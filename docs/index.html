@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Formularios</title>
+    <link rel="stylesheet" href="statics/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <!-- Logo opcional -->
+            <div class="logo-container">
+                <img src="statics/images/logo.png" alt="Logo" class="logo-header">
+            </div>
+            <h1 class="titulo-principal">Sistema de Gestión Académica</h1>
+            <p class="descripcion">Plataforma integral para gestionar inscripciones y exámenes de manera eficiente y sencilla</p>
+        </header>
+
+        <div id="bienvenida" class="bienvenida-section">
+            <h2>¡Bienvenido!</h2>
+            <p id="mensaje-usuario"></p>
+        </div>
+
+        <nav class="botones-navegacion">
+            <button class="btn btn-inicio" onclick="location.reload()">
+                <img src="statics/images/home-icon.png" alt="Inicio" class="icono-img">
+                Inicio
+            </button>
+            <button class="btn btn-inscripcion" onclick="window.location.href='templates/inscripcion.html'">
+                <img src="statics/images/inscripcion-icon.png" alt="Inscripciones" class="icono-img">
+                Inscripciones
+            </button>
+            <button class="btn btn-examen" onclick="window.location.href='templates/examen.html'">
+                <img src="statics/images/examen-icon.png" alt="Exámenes" class="icono-img">
+                Exámenes
+            </button>
+        </nav>
+
+        <footer>
+            <p>&copy; 2024 Sistema Académico - Todos los derechos reservados</p>
+        </footer>
+    </div>
+
+    <script src="js/script_bienvenida.js"></script>
+</body>
+</html>
